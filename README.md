@@ -1,0 +1,2 @@
+## 📌 Resumen
+Este proyecto es una página web educativa sobre Inteligencia Artificial. Explica qué es la IA, sus beneficios, aplicaciones y modelos más conocidos como ChatGPT, Gemini y Copilot. Está desarrollada con HTML, CSS y JavaScript, y cuenta con un diseño moderno, tecnológico e interactivo. Su objetivo es informar de manera clara y visual sobre el impacto de la Inteligencia Artificial en la actualidad.
