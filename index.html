@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inteligencia Artificial - El Futuro Hoy</title>
+    
+    <!-- Google Fonts: Poppins (Texto general) y Orbitron (Títulos tecnológicos) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Enlace a la hoja de estilos externa -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- MENSAJE DE BIENVENIDA (TOAST) -->
+    <div id="welcome-toast" class="toast hidden">
+        <div class="toast-content">
+            <div class="toast-text">
+                <h4>¡Bienvenido!</h4>
+                <p>Explora y aprende todo sobre la Inteligencia Artificial.</p>
+            </div>
+            <button id="close-toast" class="toast-close-btn">&times;</button>
+        </div>
+    </div>
+
+    <!-- CABECERA (HEADER) -->
+    <header class="main-header">
+        <div class="container header-container">
+            <!-- Logotipo/Título del sitio -->
+            <a href="#" class="logo">
+                Inteligencia <span>Artificial</span>
+            </a>
+            
+            <!-- Botón de menú para dispositivos móviles (usa un caracter Unicode ☰) -->
+            <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú">☰</button>
+            
+            <!-- Menú de navegación principal -->
+            <nav class="main-nav" id="main-nav">
+                <ul>
+                    <li><a href="#inicio" class="active">Inicio</a></li>
+                    <li><a href="#que-es">¿Qué es?</a></li>
+                    <li><a href="#beneficios">Beneficios</a></li>
+                    <li><a href="#aplicaciones">Aplicaciones</a></li>
+                    <li><a href="#galeria">Modelos de IA</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTENEDOR PRINCIPAL -->
+    <main>
+        
+        <!-- BANNER PRINCIPAL (HERO) -->
+        <section id="inicio" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-text">
+                    <span class="hero-badge">Tecnología del Mañana</span>
+                    <h1>El impacto y evolución de la <span>IA</span></h1>
+                    <p>Descubre cómo la Inteligencia Artificial está transformando nuestro mundo, automatizando tareas cotidianas y abriendo nuevas fronteras de conocimiento.</p>
+                    <div class="hero-buttons">
+                        <a href="#que-es" class="btn btn-primary">Empezar a Aprender</a>
+                        <a href="#contacto" class="btn btn-secondary">Saber Más</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="IA.jfif" alt="Representación conceptual de Inteligencia Artificial">
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: ¿QUÉ ES LA INTELIGENCIA ARTIFICIAL? -->
+        <section id="que-es" class="about-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>¿Qué es la Inteligencia Artificial?</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="about-content">
+                    <div class="about-text">
+                        <p class="lead">La <strong>Inteligencia Artificial (IA)</strong> es una rama de la informática que se dedica a crear sistemas capaces de realizar tareas que normalmente requieren inteligencia humana.</p>
+                        <p>Estas tareas incluyen el aprendizaje, el razonamiento y la autocorrección. A diferencia de los programas tradicionales, los sistemas de IA analizan grandes volúmenes de datos para identificar patrones y tomar decisiones autónomas de forma progresiva.</p>
+                        
+                        <!-- Caja de concepto clave destacado para estudiantes -->
+                        <div class="key-concept">
+                            <h5>Dato Clave</h5>
+                            <p>El término fue acuñado por primera vez en 1956 por John McCarthy en la Conferencia de Dartmouth, marcando el nacimiento de esta disciplina científica.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="about-cards">
+                        <div class="about-subcard">
+                            <h4>IA Débil (Estrecha)</h4>
+                            <p>Diseñada y entrenada para una tarea en particular, como asistentes virtuales o filtros de correo no deseado.</p>
+                        </div>
+                        <div class="about-subcard">
+                            <h4>IA Fuerte (General)</h4>
+                            <p>Sistemas hipotéticos que poseerían habilidades cognitivas humanas generales, capaces de resolver cualquier tarea intelectual.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: BENEFICIOS DE LA IA -->
+        <section id="beneficios" class="benefits-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Beneficios de la IA</h2>
+                    <div class="title-underline"></div>
+                    <p class="section-subtitle">La incorporación de la Inteligencia Artificial a la vida diaria trae consigo grandes ventajas para optimizar nuestro tiempo y capacidades.</p>
+                </div>
+                
+                <!-- Grid de 4 tarjetas de beneficios -->
+                <div class="benefits-grid">
+                    
+                    <!-- Tarjeta 1: Automatización -->
+                    <article class="benefit-card">
+                        <div class="card-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?q=80&w=400&auto=format&fit=crop" alt="Automatización de procesos">
+                        </div>
+                        <div class="card-body">
+                            <h3>Automatización</h3>
+                            <p>Permite realizar tareas repetitivas de forma automática, liberando a las personas para enfocarse en labores creativas y estratégicas.</p>
+                        </div>
+                    </article>
+
+                    <!-- Tarjeta 2: Precisión -->
+                    <article class="benefit-card">
+                        <div class="card-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=400&auto=format&fit=crop" alt="Precisión analítica">
+                        </div>
+                        <div class="card-body">
+                            <h3>Precisión y Rapidez</h3>
+                            <p>Los algoritmos procesan millones de datos en segundos y reducen significativamente el margen de error humano en análisis de datos.</p>
+                        </div>
+                    </article>
+
+                    <!-- Tarjeta 3: Disponibilidad 24/7 -->
+                    <article class="benefit-card">
+                        <div class="card-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1531747118685-ca8fa6e08806?q=80&w=400&auto=format&fit=crop" alt="Disponibilidad continua">
+                        </div>
+                        <div class="card-body">
+                            <h3>Disponibilidad 24/7</h3>
+                            <p>Los sistemas y asistentes virtuales operan sin descanso todos los días del año, brindando soporte y respuestas inmediatas.</p>
+                        </div>
+                    </article>
+
+                    <!-- Tarjeta 4: Innovación -->
+                    <article class="benefit-card">
+                        <div class="card-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=400&auto=format&fit=crop" alt="Innovación tecnológica">
+                        </div>
+                        <div class="card-body">
+                            <h3>Fomento de la Innovación</h3>
+                            <p>Facilita el descubrimiento de nuevos fármacos, el diseño de soluciones ecológicas y el nacimiento de nuevos mercados.</p>
+                        </div>
+                    </article>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: APLICACIONES DE LA IA -->
+        <section id="aplicaciones" class="apps-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Aplicaciones de la IA</h2>
+                    <div class="title-underline"></div>
+                    <p class="section-subtitle">¿Dónde se está usando hoy en día? La IA ya es parte activa de múltiples sectores clave de la sociedad.</p>
+                </div>
+                
+                <div class="apps-grid">
+                    
+                    <!-- Aplicación 1: Educación -->
+                    <div class="app-item">
+                        <div class="app-img">
+                            <img src="https://images.unsplash.com/photo-1501504905252-473c47e087f8?q=80&w=600&auto=format&fit=crop" alt="Estudiante usando laptop">
+                        </div>
+                        <div class="app-info">
+                            <span class="app-badge badge-blue">Educación</span>
+                            <h3>Aprendizaje Personalizado</h3>
+                            <p>Creación de tutores virtuales que se adaptan al ritmo de aprendizaje de cada alumno y plataformas que ayudan a evaluar tareas de forma eficiente.</p>
+                        </div>
+                    </div>
+
+                    <!-- Aplicación 2: Medicina -->
+                    <div class="app-item">
+                        <div class="app-img">
+                            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?q=80&w=600&auto=format&fit=crop" alt="Medicina avanzada">
+                        </div>
+                        <div class="app-info">
+                            <span class="app-badge badge-teal">Medicina</span>
+                            <h3>Diagnóstico Médico Avanzado</h3>
+                            <p>Análisis rápido de radiografías y tomografías para detectar enfermedades a tiempo, además de la monitorización de constantes vitales.</p>
+                        </div>
+                    </div>
+
+                    <!-- Aplicación 3: Empresas -->
+                    <div class="app-item">
+                        <div class="app-img">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=600&auto=format&fit=crop" alt="Gráficos de negocios">
+                        </div>
+                        <div class="app-info">
+                            <span class="app-badge badge-purple">Empresas</span>
+                            <h3>Optimización de Negocios</h3>
+                            <p>Análisis de mercado para predecir ventas, chatbots inteligentes para atención al cliente y optimización de cadenas de suministro.</p>
+                        </div>
+                    </div>
+
+                    <!-- Aplicación 4: Transporte -->
+                    <div class="app-item">
+                        <div class="app-img">
+                            <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?q=80&w=600&auto=format&fit=crop" alt="Vehículo inteligente">
+                        </div>
+                        <div class="app-info">
+                            <span class="app-badge badge-orange">Transporte</span>
+                            <h3>Vehículos Autónomos</h3>
+                            <p>Desarrollo de coches autónomos y optimización en tiempo real de rutas de tráfico y logística, reduciendo tiempos de traslado.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: MODELOS DE IA MÁS CONOCIDOS -->
+        <section id="galeria" class="gallery-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Las Inteligencias Artificiales Más Conocidas</h2>
+                    <div class="title-underline"></div>
+                    <p class="section-subtitle">Conoce los principales modelos de IA que están liderando la revolución tecnológica.</p>
+                </div>
+                
+                <div class="gallery-grid">
+                    
+                    <!-- Tarjeta 1: ChatGPT -->
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1676299081847-824916de030a?q=80&w=500&auto=format&fit=crop" alt="Interfaz de ChatGPT">
+                        <div class="gallery-overlay">
+                            <div class="overlay-text">
+                                <h3>ChatGPT (OpenAI)</h3>
+                                <p>Asistente de Inteligencia Artificial desarrollado por OpenAI que ayuda a responder preguntas, generar textos, programar y aprender sobre diferentes temas.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta 2: Google Gemini -->
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1707343843437-caacff5cfa74?q=80&w=500&auto=format&fit=crop" alt="Concepto visual de Google Gemini">
+                        <div class="gallery-overlay">
+                            <div class="overlay-text">
+                                <h3>Google Gemini</h3>
+                                <p>Modelo de Inteligencia Artificial de Google capaz de generar contenido, analizar información y ayudar en tareas de productividad e investigación.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta 3: Microsoft Copilot -->
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?q=80&w=500&auto=format&fit=crop" alt="Asistente Microsoft Copilot">
+                        <div class="gallery-overlay">
+                            <div class="overlay-text">
+                                <h3>Microsoft Copilot</h3>
+                                <p>Asistente inteligente de Microsoft que ayuda a crear documentos, programar, analizar datos y mejorar la productividad.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta 4: Blackbox AI -->
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1605379399642-870262d3d051?q=80&w=500&auto=format&fit=crop" alt="Programación asistida por Blackbox AI">
+                        <div class="gallery-overlay">
+                            <div class="overlay-text">
+                                <h3>Blackbox AI</h3>
+                                <p>Herramienta de Inteligencia Artificial enfocada en programación que permite generar código, corregir errores y explicar funciones en diferentes lenguajes.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: FORMULARIO DE CONTACTO -->
+        <section id="contacto" class="contact-section">
+            <div class="container">
+                <div class="contact-wrapper">
+                    <!-- Información lateral de contacto -->
+                    <div class="contact-info">
+                        <h3>¿Tienes dudas?</h3>
+                        <p>Si eres estudiante, docente o simplemente te apasiona la Inteligencia Artificial, ponte en contacto con nosotros. ¡Estaremos encantados de responder tus preguntas!</p>
+                        
+                        <div class="contact-info-list">
+                            <div class="info-item">
+                                <strong>Correo:</strong>
+                                <span>info@inteligenciaartificial.edu</span>
+                            </div>
+                            <div class="info-item">
+                                <strong>Ubicación:</strong>
+                                <span>Laboratorio de Tecnología, Campus Virtual</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Formulario de contacto -->
+                    <div class="contact-form-container">
+                        <h3>Escríbenos</h3>
+                        <form id="ai-contact-form" novalidate>
+                            
+                            <!-- Campo Nombre -->
+                            <div class="form-group">
+                                <label for="name">Nombre Completo</label>
+                                <input type="text" id="name" placeholder="Tu nombre" required>
+                                <span class="error-msg" id="name-error">El nombre es requerido (mínimo 3 caracteres).</span>
+                            </div>
+
+                            <!-- Campo Correo -->
+                            <div class="form-group">
+                                <label for="email">Correo Electrónico</label>
+                                <input type="email" id="email" placeholder="correo@ejemplo.com" required>
+                                <span class="error-msg" id="email-error">Introduce un correo electrónico válido.</span>
+                            </div>
+
+                            <!-- Campo Mensaje -->
+                            <div class="form-group">
+                                <label for="message">Mensaje o Consulta</label>
+                                <textarea id="message" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                                <span class="error-msg" id="message-error">El mensaje debe tener al menos 10 caracteres.</span>
+                            </div>
+
+                            <!-- Botón de Envío -->
+                            <button type="submit" class="btn btn-primary btn-block">Enviar Mensaje</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER (PIE DE PÁGINA) -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <h3>Inteligencia Artificial</h3>
+                <p>Educar hoy para entender el mañana.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Enlaces rápidos</h4>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#que-es">¿Qué es?</a></li>
+                    <li><a href="#beneficios">Beneficios</a></li>
+                    <li><a href="#aplicaciones">Aplicaciones</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-social">
+                <h4>Redes Sociales</h4>
+                <div class="social-icons">
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">Twitter</a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+            </div>
+        </div>
+<div class="footer-bottom">
+    <div class="container">
+        <p>&copy; 2026 Inteligencia Artificial Educativa. Todos los derechos reservados.</p>
+        <p>Desarrollado por: <strong>Sebastián Cardenas Davila</strong></p>
+    </div>
+</div>
+    </footer>
+
+    <!-- BOTÓN VOLVER AL INICIO (Usa la flecha Unicode ↑) -->
+    <button id="back-to-top" class="back-to-top" aria-label="Volver al inicio">↑</button>
+
+    <!-- Enlace al archivo de lógica JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
